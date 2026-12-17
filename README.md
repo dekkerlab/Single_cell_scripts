@@ -10,7 +10,7 @@ The repository is organized into four directories: Hi-C_Fig1_3, Image_Fig2_3_4 a
 
 ## Citation
 
-Work in Progress
+Huo, X., Wang, Y., Yang, L., Min, J., Huey, J., Maehr, R., Gibcus, J.H., Alber, F., Dekker, J. (2026) Pluripotent and differentiated cells display distinct genomic and nuclear landscapes of genome folding variability. bioRxiv. doi.org/10.64898/2026.11.16.766639.
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
